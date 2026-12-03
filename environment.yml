@@ -1,0 +1,17 @@
+name: vp-info
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - kwant=1.5
+  - numpy=2.4
+  - scipy=1.17
+  - matplotlib=3.11
+  - seaborn
+  - h5py
+  - joblib
+  - colorlog
+  - tqdm
+  - pytest
+  - ipython
+  - libblas=*=*openblas

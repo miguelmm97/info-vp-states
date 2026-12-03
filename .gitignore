@@ -1,0 +1,19 @@
+# Python, test and editor files
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+
+# Figures and notes are not tracked
+figures/
+notes/
+*.pdf
+*.png
+
+# Generated data and run logs are not tracked
+data/
+logs/
+*.log
